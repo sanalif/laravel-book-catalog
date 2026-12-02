@@ -1,59 +1,53 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Laravel book catalog
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A web-programming coursework application for creating and listing books.
 
-## About Laravel
+## Origin and attribution
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Original coursework identifier: Pemweb_W13. Built on the Laravel application skeleton; the original README contains Laravel framework documentation and attribution. Framework badges are upstream metadata, not proof that this application passed tests.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Scope and verification
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+This draft is based on static inspection of the collected default-branch snapshot only, not repository history. Runtime was not tested. No installation, repository code execution, or remote changes were performed.
 
-## Learning Laravel
+## Implemented in source
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+- A Blade form at / creates books using title, author, year, and stock.
+- A table lists stored books.
+- GET /api/books lists books; POST /api/books creates a book.
+- Book, Member, and Loan models define relationships, but member/loan workflows are not exposed by the inspected routes.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Installation and run status
 
-## Laravel Sponsors
+No installation or run procedure has been verified for this snapshot. Executable setup commands are intentionally withheld from this draft. Review the requirements and known limitations first; an isolated build or preview is needed before publishing a tested procedure.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Known limitations
 
-### Premium Partners
+- Both create handlers lack server-side input validation.
+- The book API write route has no authentication or authorization middleware.
+- No update/delete book endpoints or loan-management UI are implemented.
+- The inspected feature test is a scaffold HTTP status check, not coverage of catalog behavior.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Suggested next work (not implemented or promised)
 
-## Contributing
+Add server-side validation, define access-control policy, and write database-backed API/form tests.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Source map
 
-## Code of Conduct
+- `README.md`
+- `app/Http/Controllers/BookController.php`
+- `app/Http/Controllers/BookPageController.php`
+- `app/Models/Book.php`
+- `app/Models/Loan.php`
+- `app/Models/Member.php`
+- `bootstrap/app.php`
+- `composer.json`
+- `database/migrations/2026_01_02_035632_create_books_table.php`
+- `package.json`
+- `resources/views/welcome.blade.php`
+- `routes/api.php`
+- `routes/web.php`
+- `tests/Feature/ExampleTest.php`
+## Repository identity
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Current repository: `sanalif/laravel-book-catalog`. Original repository identifier: `Pemweb_W13`. The original coursework context and contribution history are retained.
